@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body {
+    background-color: #8AA6BF;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin: 0px;
+    margin: auto;
+}
+
+div.container {
+    background-color: #262630;
+    margin: auto;
+}
+
+div.logo {
+    color: white;
+    font-weight: bold;
+}
+
+header.topo-site {
+    background-color: #14141a;
+    padding: 10px;
+}
+
+header nav {
+    text-align: right;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+main {
+    background-image: linear-gradient(to top, #262630, #272532, #373446);
+    padding: 50px;
+}
+section.banner {
+    color: white;
+    text-align: center;
+}
+
+section.banner > a {
+    display: block;
+    width: 85px;
+    margin: auto;
+    background-color: #BEEF60;
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+section.recursos > h2 {
+    text-align: center;
+    color: #73707D;
+    font-weight: 100;
+}
+
+div.card-recurso {
+    background-color: #EDF4EA;
+    max-width: 500px;
+    margin: auto;
+    margin-bottom: 13px;
+    padding: 5px;
+    border-radius: 20px;
+    border-style: solid;
+    border-color: #CBE79F;
+} 
+
+
+div.card-recurso h3, p {
+    margin: 5px;
+}
+
+section.formulario-secao {
+    background-color: #393747;
+    max-width: 500px;
+    margin: auto;
+    padding: 10px;
+    border-radius: 14px;
+    color: white;
+    text-align: center;
+}
+
+section.formulario-secao input {
+    border-radius: 10px;
+    padding: 7px;
+}
+
+section.formulario-secao button {
+    display: block;
+    margin: auto;
+    background: green;
+    padding: 10px;
+    border-radius: 20px;
+    width: 300px;
+    margin-top: 10px;
+    color: black;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #393747;
+    padding: 10px;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14.7px;
+    font-weight: 100;
+}
